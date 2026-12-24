@@ -1,0 +1,7 @@
+interface:
+  display_name: "原子性静态检查"
+  short_description: "静态检查状态跃迁原子性、事务边界与多步操作部分失败风险"
+  default_prompt: "使用 $concurrency-atomicity 静态检查目标流程的原子性与部分失败风险。"
+
+policy:
+  allow_implicit_invocation: true

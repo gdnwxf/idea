@@ -1,0 +1,7 @@
+interface:
+  display_name: "幂等键静态检查"
+  short_description: "静态检查幂等键粒度、原子占坑、冲突处理与过期重放边界"
+  default_prompt: "使用 $concurrency-idempotency 静态检查目标接口与异步消费的幂等键与去重设计。"
+
+policy:
+  allow_implicit_invocation: true

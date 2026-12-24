@@ -1,0 +1,7 @@
+interface:
+  display_name: "残留逻辑清理"
+  short_description: "行为变更后定位并删除孤儿/残留死代码，删除前完成取证与用户确认"
+  default_prompt: "使用 $dead-logic-cleanup 定位并清理变更后遗留的残留逻辑。"
+
+policy:
+  allow_implicit_invocation: true

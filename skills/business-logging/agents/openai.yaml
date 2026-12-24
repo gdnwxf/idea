@@ -1,0 +1,7 @@
+interface:
+  display_name: "业务日志链路"
+  short_description: "修改业务逻辑时补齐关键日志并串联可检索的业务链路信息"
+  default_prompt: "使用 $business-logging 设计并补齐关键业务日志，保持同步和异步链路可关联。"
+
+policy:
+  allow_implicit_invocation: true

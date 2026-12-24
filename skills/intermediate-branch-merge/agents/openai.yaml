@@ -1,0 +1,7 @@
+interface:
+  display_name: "中间分支安全合并"
+  short_description: "合并有冲突且目标非 main/master 时，用中间分支解决并验证完整性"
+  default_prompt: "使用 $intermediate-branch-merge 预检冲突并按门禁决定直提源分支或经中间分支安全合并。"
+
+policy:
+  allow_implicit_invocation: true

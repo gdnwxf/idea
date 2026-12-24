@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bug 排查闭环"
+  short_description: "只读复现 Bug、定位根因并给出修复与验证建议"
+  default_prompt: "使用 $bug-investigation-closure 复现问题、定位根因并给出修复建议和验证方式。"
+
+policy:
+  allow_implicit_invocation: true

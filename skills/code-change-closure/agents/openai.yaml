@@ -1,0 +1,7 @@
+interface:
+  display_name: "代码修改闭环"
+  short_description: "按风险自适应完成代码修改、测试、验证和 Diff 回查"
+  default_prompt: "使用 $code-change-closure 按改动风险选择最小必要闭环并完成代码修改。"
+
+policy:
+  allow_implicit_invocation: true

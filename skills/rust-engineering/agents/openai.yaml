@@ -1,0 +1,7 @@
+interface:
+  display_name: "Rust规范"
+  short_description: "处理 Rust 特有所有权、类型、并发和 crate API 风险"
+  default_prompt: "使用 $rust-engineering 处理当前任务中关键的 Rust 特有语义。"
+
+policy:
+  allow_implicit_invocation: true

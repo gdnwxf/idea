@@ -1,0 +1,7 @@
+interface:
+  display_name: "Python规范"
+  short_description: "处理 Python 特有异步、异常、类型和资源风险"
+  default_prompt: "使用 $python-engineering 处理当前任务中关键的 Python 特有语义。"
+
+policy:
+  allow_implicit_invocation: true

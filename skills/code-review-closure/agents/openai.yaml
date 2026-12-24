@@ -1,0 +1,7 @@
+interface:
+  display_name: "代码 Review 闭环"
+  short_description: "代码评审的问题优先输出、风险判断和验证回查闭环流程"
+  default_prompt: "使用 $code-review-closure 对当前代码或 diff 做问题优先的代码 Review。"
+
+policy:
+  allow_implicit_invocation: true

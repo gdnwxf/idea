@@ -1,0 +1,7 @@
+interface:
+  display_name: "插件优先设计"
+  short_description: "真正独立的新能力优先按可独立接入宿主的功能插件设计"
+  default_prompt: "使用 $plugin-first-design 判断当前需求是否为独立新能力，并通过现有插件或稳定扩展点旁路接入。"
+
+policy:
+  allow_implicit_invocation: true

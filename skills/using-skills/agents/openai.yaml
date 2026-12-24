@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skill 路由"
+  short_description: "按最终交付物选择主 Skill，并补充必要的专项或领域约束"
+  default_prompt: "使用 $using-skills 按最终交付物为当前任务选择最小 Skill 集。"
+
+policy:
+  allow_implicit_invocation: true

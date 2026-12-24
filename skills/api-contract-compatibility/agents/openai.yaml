@@ -1,0 +1,7 @@
+interface:
+  display_name: "接口契约兼容"
+  short_description: "跨服务接口新增/修改字段时评估兼容性并约定发布顺序与默认值兜底"
+  default_prompt: "使用 $api-contract-compatibility 评估接口字段变更兼容性，明确缺省语义、调用方口径与发布顺序。"
+
+policy:
+  allow_implicit_invocation: true

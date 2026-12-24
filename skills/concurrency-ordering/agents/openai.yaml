@@ -1,0 +1,7 @@
+interface:
+  display_name: "执行顺序静态检查"
+  short_description: "静态检查消息乱序、并发覆盖、版本号单调性与因果时序假设"
+  default_prompt: "使用 $concurrency-ordering 静态检查目标流程的乱序到达、并发覆盖与时序依赖风险。"
+
+policy:
+  allow_implicit_invocation: true

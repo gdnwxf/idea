@@ -1,0 +1,7 @@
+interface:
+  display_name: "GoZero规范"
+  short_description: "处理 Go 与 go-zero 特有并发、上下文和分层风险"
+  default_prompt: "使用 $gozero-engineering 处理当前任务中关键的 Go 或 go-zero 特有语义。"
+
+policy:
+  allow_implicit_invocation: true

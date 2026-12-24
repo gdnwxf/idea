@@ -1,0 +1,7 @@
+interface:
+  display_name: "原语语义复用"
+  short_description: "核实已有原语的语义与副作用，在保持行为一致的前提下收敛重复逻辑"
+  default_prompt: "使用 $primitive-reuse-first 核实已有原语的语义与副作用，在当前任务内复用等价能力并验证行为一致性。"
+
+policy:
+  allow_implicit_invocation: true

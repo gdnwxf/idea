@@ -1,0 +1,7 @@
+interface:
+  display_name: "取消与超时静态检查"
+  short_description: "静态检查取消传播、全阶段超时、跨等待持锁及超时后半完成态"
+  default_prompt: "使用 $concurrency-cancellation-timeout 静态检查目标代码的取消传播、超时边界与清理路径。"
+
+policy:
+  allow_implicit_invocation: true

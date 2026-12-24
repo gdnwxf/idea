@@ -1,0 +1,7 @@
+interface:
+  display_name: "链路变更验证"
+  short_description: "调用链路或业务链路变化时的验证方案交付与执行流程"
+  default_prompt: "使用 $callchain-change-verification 为本次链路变更产出日志对照和出入参模拟对照的验证方案并逐项执行。"
+
+policy:
+  allow_implicit_invocation: true

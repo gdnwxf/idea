@@ -1,0 +1,7 @@
+interface:
+  display_name: "调用链分析"
+  short_description: "调用链、影响面、异步链路和复杂分支分析闭环流程"
+  default_prompt: "使用 $callchain-analysis 分析入口、调用链、数据流转和关键分支。"
+
+policy:
+  allow_implicit_invocation: true

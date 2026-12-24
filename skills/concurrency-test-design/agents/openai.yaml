@@ -1,0 +1,7 @@
+interface:
+  display_name: "并发测试设计"
+  short_description: "仅用户要求时设计并发与分布式交错测试、屏障、假时钟及不变量断言"
+  default_prompt: "使用 $concurrency-test-design 为目标并发或分布式链路设计可判定的交错测试方案。"
+
+policy:
+  allow_implicit_invocation: false

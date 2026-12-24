@@ -1,0 +1,7 @@
+interface:
+  display_name: "并发测试执行"
+  short_description: "仅用户要求时执行并发/分布式交错测试并采集历史、日志与副作用核对"
+  default_prompt: "使用 $concurrency-test-execution 执行并发或分布式测试方案并核对不变量与副作用。"
+
+policy:
+  allow_implicit_invocation: false

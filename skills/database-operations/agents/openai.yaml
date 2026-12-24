@@ -1,0 +1,7 @@
+interface:
+  display_name: "数据库操作"
+  short_description: "按数据量选择逐条或批量执行并约束数据库事务边界"
+  default_prompt: "使用 $database-operations 设计数据库操作，遵守逐条/批量与事务边界约定。"
+
+policy:
+  allow_implicit_invocation: true

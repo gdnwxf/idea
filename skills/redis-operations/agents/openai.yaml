@@ -1,0 +1,7 @@
+interface:
+  display_name: "Redis 操作"
+  short_description: "Redis 操作领域约束与多 key 单 key 删除规则"
+  default_prompt: "使用 $redis-operations 实现 Redis 操作，并保持多 key 删除为单 key 操作。"
+
+policy:
+  allow_implicit_invocation: true

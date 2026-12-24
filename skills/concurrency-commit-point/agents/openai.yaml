@@ -1,0 +1,7 @@
+interface:
+  display_name: "提交点静态检查"
+  short_description: "静态审计持久化提交点前后的外部副作用、崩溃丢失与读写一致性"
+  default_prompt: "使用 $concurrency-commit-point 静态审计目标链路的提交点顺序与崩溃不一致路径。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "竞态条件静态分析"
+  short_description: "静态分析共享状态交错、TOCTOU、锁覆盖与并发重复触发问题"
+  default_prompt: "使用 $concurrency-race-analysis 静态分析目标代码的并发竞态窗口与失败路径。"
+
+policy:
+  allow_implicit_invocation: true

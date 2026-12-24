@@ -1,0 +1,7 @@
+interface:
+  display_name: "并发静态扫描"
+  short_description: "对并发、异步与分布式链路做只读静态扫描，默认不写不跑测试用例"
+  default_prompt: "使用 $concurrency-static-scan 对目标并发或分布式链路做只读静态扫描并给出具体失败路径。"
+
+policy:
+  allow_implicit_invocation: true

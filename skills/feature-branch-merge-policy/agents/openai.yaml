@@ -1,0 +1,7 @@
+interface:
+  display_name: "功能分支合流策略"
+  short_description: "功能/开发分支只允许从 origin/main 合流，其他分支默认禁止直连"
+  default_prompt: "使用 $feature-branch-merge-policy 校验合并方向与 source 合法性，确保功能分支仅从 origin/main 合流。"
+
+policy:
+  allow_implicit_invocation: true

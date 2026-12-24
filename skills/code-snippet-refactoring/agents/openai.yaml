@@ -1,0 +1,7 @@
+interface:
+  display_name: "代码片段重构"
+  short_description: "保持行为不变的重构专家：语义提取边界、稳定接口、模块职责与跨模块架构"
+  default_prompt: "使用 $code-snippet-refactoring 对目标代码做保持行为的重构。"
+
+policy:
+  allow_implicit_invocation: true
