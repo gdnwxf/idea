@@ -4,7 +4,7 @@ description: 对并发、异步或分布式业务链路做只读静态扫描时�
 ---
 # 并发与分布式静态扫描
 
-默认只读代码与配置，**不主动编写或运行测试用例**（仅用户明确要求测试时叠加 `concurrency-test-design` / `concurrency-test-execution`）。具体部署拓扑（多实例）、存储主从读写分离及接口并发维度默认假设见[架构 Profile](../../profiles/architecture.md)。
+默认只读代码与配置，**不主动编写或运行测试用例**（仅用户明确要求测试时叠加 `concurrency-test-design` / `concurrency-test-execution`）。具体部署拓扑（多实例）、存储主从读写分离及接口并发维度默认假设见[架构 Profile](../code-change-closure/profiles/architecture.md)。
 
 ## 扫描流程
 
